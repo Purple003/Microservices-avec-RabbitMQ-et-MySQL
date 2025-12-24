@@ -60,7 +60,7 @@ Ce TP comporte deux mini-projets :
 - Aya Arroche
 
 ## Encadré par
--Mohamed Lachgar
+- Mohamed Lachgar
 ---
 
    
